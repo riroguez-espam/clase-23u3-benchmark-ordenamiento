@@ -3,7 +3,7 @@ import java.util.Arrays;
 public class EjecutorBenchmark {
     private final AlgoritmosOrdenamiento algoritmos = new AlgoritmosOrdenamiento();
 
-    // TODO 1: Mide el tiempo de ejecución en ms del algoritmo elegido sobre una copia del arreglo sin alterar la entrada original.
+    // todo 1: Mide el tiempo de ejecución en ms del algoritmo elegido sobre una copia del arreglo sin alterar la entrada original.
     public double medirMs(int[] base, String algoritmo) {
         int[] copia = Arrays.copyOf(base, base.length);
         long inicio = System.nanoTime();

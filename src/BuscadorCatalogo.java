@@ -3,7 +3,7 @@ import java.util.Arrays;
 public class BuscadorCatalogo {
     private final AlgoritmosOrdenamiento algoritmos = new AlgoritmosOrdenamiento();
 
-    // TODO 3: Ordena una copia del arreglo con QuickSort y busca el código objetivo mediante búsqueda binaria iterativa.
+    // todo 3: Ordena una copia del arreglo con QuickSort y busca el código objetivo mediante búsqueda binaria iterativa.
     public int ordenarYBuscar(int[] codigos, int codigoObjetivo) {
         int[] copia = Arrays.copyOf(codigos, codigos.length);
         algoritmos.quickSort(copia);
