@@ -1,5 +1,5 @@
 public class AnalizadorTiempos {
-    // TODO 2: Calcula el factor de aceleración (speedup) evitando división por cero y determina el algoritmo más rápido.
+    // todo 2: Calcula el factor de aceleración (speedup) evitando división por cero y determina el algoritmo más rápido.
     public double calcularSpeedup(double tiempoLento, double tiempoRapido) {
         if (tiempoRapido <= 0.0) {
             return 0.0;
